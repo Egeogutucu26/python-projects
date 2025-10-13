@@ -26,7 +26,9 @@ A simple calculator app using Python functions.
 ## 🚀 Upcoming Projects
 - Instagram automation bot 🤖  
 - Data analysis with Pandas 📊  
-- Simple AI chatbot 💬  
+- Simple AI chatbot 💬
+
+⭐ If you like my projects, feel free to star this repo!  
 
 ---
 
