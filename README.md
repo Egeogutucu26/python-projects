@@ -5,6 +5,7 @@ I enjoy building tools that make tasks easier and learning new technologies ever
 I'm continuously improving my skills and always open to learning new things in the world of software. 🚀
 ---
 
+
 ## 🐍 My Python Projects  
 
 These are small Python projects I built while learning to code:
