@@ -33,4 +33,7 @@ A simple calculator app using Python functions.
 
 ---
 
-📫 **Contact:** [github.com/Egeogutucu26](https://github.com/Egeogutucu26)  
+📫 📫 **Contact:**  
+- GitHub: [github.com/Egeogutucu26](https://github.com/Egeogutucu26)  
+- Email: egeogutucu@gmail.com  
+
