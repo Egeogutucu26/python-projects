@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Ege Öğütücü  
 
-I'm a **Python developer** focusing on automation, data scraping, and simple AI projects.  
+I'm a Python developer focusing on automation, data scraping, and simple AI projects.  
 I enjoy building tools that make tasks easier and learning new technologies every day.  
-
+I'm continuously improving my skills and always open to learning new things in the world of software. 🚀
 ---
 
 ## 🐍 My Python Projects  
