@@ -29,6 +29,11 @@ A simple calculator app using Python functions.
 - Data analysis with Pandas 📊  
 - Simple AI chatbot 💬
 
+# Python Projects
+
+Python öğrenme sürecimde yazdığım pratik projeler ve alıştırmalar (OOP, dosya işlemleri,
+veri yapıları vb.).
+
 ⭐ If you like my projects, feel free to star this repo!  
 
 ---
