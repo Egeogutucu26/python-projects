@@ -22,6 +22,12 @@ Scrapes top headlines from **Hacker News** using `requests` and `BeautifulSoup`.
 A simple calculator app using Python functions.  
 🧠 Practiced conditional logic and arithmetic operations.
 
+### Running
+```bash
+pip install -r requirements.txt
+python3 weather_app.py
+```
+
 ---
 
 ## 🚀 Upcoming Projects
@@ -29,16 +35,11 @@ A simple calculator app using Python functions.
 - Data analysis with Pandas 📊  
 - Simple AI chatbot 💬
 
-# Python Projects
-
-Python öğrenme sürecimde yazdığım pratik projeler ve alıştırmalar (OOP, dosya işlemleri,
-veri yapıları vb.).
-
 ⭐ If you like my projects, feel free to star this repo!  
 
 ---
 
-📫 📫 **Contact:**  
+📫 **Contact:**  
 - GitHub: [github.com/Egeogutucu26](https://github.com/Egeogutucu26)  
 - Email: egeogutucu@gmail.com  
 
